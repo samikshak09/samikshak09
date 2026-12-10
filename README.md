@@ -1,142 +1,118 @@
-# Hey, I'm Samiksha Khandagale! 
+# Hi, I'm Samiksha Khandagale! 🌸
 
-![Pink Banner](https://capsule-render.vercel.app/api?type=waving&color=0:3B1832,40:9E4770,100:F4B6CF&height=210&section=header&text=Samiksha%20Khandagale&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Creating%20%7C%20Learning%20%7C%20Building&descAlignY=58&descSize=17)
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=500&size=20&duration=3000&pause=1000&color=D98CAE&center=true&vCenter=true&width=600&lines=Computer+Engineering+Student;Exploring+AI%2C+ML+%26+Data+Science;Turning+Ideas+Into+Real+Projects;Learning%2C+Building+%26+Growing" />
+</p>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=E88AB5&center=true&vCenter=true&width=600&lines=Computer+Engineering+Student;Exploring+AI+%26+Machine+Learning;Python+%7C+Data+Science+%7C+SQL;Turning+Ideas+Into+Reality)](https://git.io/typing-svg)
-
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/samikshak09)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/samiksha-khandagale/)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:samikshak0910@gmail.com)
-
----
-
-## 🎀 A Little About Me
-
-Hey! I'm **Samiksha**, a final-year Computer Engineering student at Fr. Conceicao Rodrigues Institute of Technology, Mumbai.
-
-I'm passionate about exploring the world of technology, especially Artificial Intelligence, Machine Learning and Data Science. I enjoy working on projects, collaborating with people and learning something new along the way.
-
-- 🎓 B.Tech in Computer Engineering (2023–2027)
-- 🤖 Exploring AI, Machine Learning and Data Science
-- 💻 Working with Python, SQL and data-driven technologies
-- 🧩 Interested in building solutions to real-world problems
-- 🌸 Learning, experimenting and growing one project at a time.
+<p align="center">
+  <a href="https://github.com/samikshak09">
+    <img src="https://img.shields.io/badge/GitHub-3B1832?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/in/samiksha-khandagale/">
+    <img src="https://img.shields.io/badge/LinkedIn-D98CAE?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+</p>
 
 ---
 
-## 💗 My Tech Stack
+## 🌷 About Me
 
-**Languages**
+I'm a final-year Computer Engineering student at **Fr. C. Rodrigues Institute of Technology, Vashi**, passionate about exploring technology and building solutions that make a difference.
 
-![Python](https://img.shields.io/badge/Python-D98BAF?style=flat-square&logo=python&logoColor=white)
-![C](https://img.shields.io/badge/C-C58AA8?style=flat-square&logo=c&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E98AAE?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-C77BA5?style=flat-square&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+I enjoy working with **Artificial Intelligence, Machine Learning, and Data Science**. I'm always curious to learn new technologies, experiment with ideas, and turn them into meaningful projects.
 
-**AI / ML & Data Science**
-
-![Pandas](https://img.shields.io/badge/Pandas-BB82A9?style=flat-square&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-C58AA8?style=flat-square&logo=numpy&logoColor=white)
-![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-E9A0B9?style=flat-square&logo=scikitlearn&logoColor=white)
-![XGBoost](https://img.shields.io/badge/XGBoost-D98BAF?style=flat-square)
-![SHAP](https://img.shields.io/badge/SHAP-BB82A9?style=flat-square)
-
-**Databases & Backend**
-
-![MySQL](https://img.shields.io/badge/MySQL-C58AA8?style=flat-square&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-9DAD8A?style=flat-square&logo=mongodb&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-9B8AB8?style=flat-square&logo=postgresql&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-8C647C?style=flat-square&logo=flask&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-7BAE9B?style=flat-square&logo=fastapi&logoColor=white)
-
-**Tools & Platforms**
-
-![Git](https://img.shields.io/badge/Git-E58AA7?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-9C718B?style=flat-square&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-8B9EC7?style=flat-square&logo=visualstudiocode&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-D98BAF?style=flat-square&logo=figma&logoColor=white)
+- 🎓 Pursuing B.Tech in Computer Engineering
+- 🤖 Exploring AI, Machine Learning and Data Analytics
+- 💻 Working with Python, SQL and web technologies
+- 🌱 Learning, building and improving every day
+- ✨ Open to opportunities, collaborations and new experiences
 
 ---
 
-## 🌸 Featured Projects
+## 💻 Tech Stack
 
-### 🎓 [MS-Admit — AI-Powered Admission Intelligence Platform](https://github.com/Shubhk-2005/Major_project)
+**Programming Languages**
 
-An AI-powered platform that helps students evaluate their chances of getting into international universities and make informed admission decisions.
+![Python](https://img.shields.io/badge/Python-D98CAE?style=for-the-badge&logo=python&logoColor=white)
+![C](https://img.shields.io/badge/C-3B1832?style=for-the-badge&logo=c&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-E8A0BF?style=for-the-badge&logo=mysql&logoColor=white)
 
-**Highlights**
-- ML-based admission competitiveness prediction.
-- University classification into Reach, Target and Consider categories.
-- Explainable AI using SHAP.
-- AI-powered SOP evaluation using Google Gemini.
-- Resume parsing and profile analysis.
-- Interactive what-if simulator and personalized improvement roadmaps.
-- University rankings explorer and application tracker.
+**Web Development**
 
-**My Contribution:** Database handling, including MongoDB setup, as part of the project team.
+![HTML5](https://img.shields.io/badge/HTML5-D98CAE?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-3B1832?style=for-the-badge&logo=css3&logoColor=white)
+![React](https://img.shields.io/badge/React-E8A0BF?style=for-the-badge&logo=react&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-3B1832?style=for-the-badge&logo=next.js&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-D98CAE?style=for-the-badge&logo=node.js&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-3B1832?style=for-the-badge&logo=flask&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-E8A0BF?style=for-the-badge&logo=bootstrap&logoColor=white)
 
-**Tech Stack:** Python · React · TypeScript · FastAPI · XGBoost · Scikit-learn · SHAP · MongoDB · Gemini
+**Databases & Tools**
 
-💻 [View GitHub Repository](https://github.com/Shubhk-2005/Major_project)  
-🌐 [Visit Live Demo](https://msadmit.vercel.app)
-
----
-
-### 💼 Intern-Ally — AI-Driven Internship & Placement Platform
-
-An intelligent platform designed to simplify campus internship and placement processes through automated listing aggregation, AI-powered recommendations and resume scoring.
-
-- Contributed to PostgreSQL database design.
-- Developed as a collaborative project for Smart India Hackathon 2025.
-
-**Tech Stack:** Python · React · Node.js · Express · PostgreSQL
+![MySQL](https://img.shields.io/badge/MySQL-D98CAE?style=for-the-badge&logo=mysql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-3B1832?style=for-the-badge&logo=mongodb&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-E8A0BF?style=for-the-badge&logo=github&logoColor=white)
+![Google Colab](https://img.shields.io/badge/Google%20Colab-D98CAE?style=for-the-badge&logo=googlecolab&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-3B1832?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-E8A0BF?style=for-the-badge&logo=figma&logoColor=white)
 
 ---
 
-### 📊 Customer Segmentation — K-Means Clustering
+## 🚀 Featured Projects
 
-A machine learning project focused on identifying customer groups based on income and spending patterns.
+### 🎓 [MS-Admit – AI-Powered Admission Competitiveness and Profile Optimizer](https://github.com/Shubhk-2005/Major_project)
 
-- Grouped 200 customers into five meaningful segments.
-- Used elbow and silhouette analysis to identify optimal clusters.
-- Visualized customer behaviour and spending patterns.
+An AI-powered platform designed to help students evaluate their university admission competitiveness and improve their application profiles.
 
-**Tech Stack:** Python · Pandas · Scikit-learn · Matplotlib · Seaborn
+- Worked on database management and handling.
+- Involves admission-related datasets and profile analysis.
+- Uses machine learning and explainability techniques to support insights.
 
----
+🔗 [Live Demo](https://msadmit.vercel.app) | [GitHub Repository](https://github.com/Shubhk-2005/Major_project)
 
-### 🌍 [JeevanRakshak — Emergency Response System](https://github.com/rionafernandes/JeevanRakshak)
+### 💼 Intern-Ally – AI-Driven Internship and Placement Platform
 
-A collaborative project focused on improving emergency response coordination and healthcare accessibility.
+A platform focused on helping students explore internship and placement opportunities through intelligent features.
 
-- Emergency response coordination.
-- Ambulance dispatch and route optimization.
-- Hospital resource and capacity management.
+- Designed to support students in their career journey.
+- Focuses on simplifying internship and placement-related processes.
 
-**Tech Stack:** React · Flutter · Next.js · Node.js · Python · PostgreSQL · PostGIS
+### 📊 Customer Segmentation Using K-Means Clustering
+
+A machine learning project focused on grouping customers based on similarities in their characteristics and behaviour.
+
+- Implemented K-Means clustering.
+- Explored customer segmentation and unsupervised learning.
+- Developed as part of my Machine Learning internship.
+
+### 🚑 [JeevanRakshak – Emergency Response System](https://github.com/rionafernandes/JeevanRakshak)
+
+A collaborative project focused on supporting emergency response and helping improve access to emergency assistance.
+
+- Contributed to the project as a GitHub contributor.
+- Collaborated with other developers on the project.
 
 🔗 [View GitHub Repository](https://github.com/rionafernandes/JeevanRakshak)
 
 ---
 
-## 🦋 Currently Working On
+## 🌱 Currently Working On
 
 **AI-Driven Geospatial Intelligence for Disaster Management**
 
-Exploring satellite imagery, machine learning and geospatial data to support deforestation monitoring and flood and fire risk prediction.
+Exploring how artificial intelligence and geospatial technologies can be used to support disaster-related analysis and decision-making.
 
 ---
 
 ## 💼 Experience
 
-**Machine Learning Intern | Triple One Solutions**
+**Machine Learning Intern — Triple One Solutions**
 
 *August 2026 – October 2026*
 
-- Implemented customer segmentation using K-Means clustering.
-- Analyzed customer income and spending patterns.
-- Used elbow and silhouette analysis to identify optimal clusters.
+- Worked on a customer segmentation project using K-Means clustering.
+- Explored machine learning concepts and unsupervised learning.
+- Gained practical exposure to applying ML techniques to real-world datasets.
 
 ---
 
@@ -144,16 +120,6 @@ Exploring satellite imagery, machine learning and geospatial data to support def
 
 - 🏆 **Smart India Hackathon 2025** — Grand Finalist
 - 🌟 **Build for Bharat 2026** — Top 6 Finalist
-
----
-
-## 📊 GitHub Statistics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=samikshak09&show_icons=true&theme=default&bg_color=FFF5F8&title_color=C45D8A&icon_color=DB83AB&text_color=68465A&border_color=F1C5D8&hide_border=false&rank_icon=github)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=samikshak09&layout=compact&bg_color=FFF5F8&title_color=C45D8A&text_color=68465A&border_color=F1C5D8)
-
-![GitHub Streak](https://streak-stats.demolab.com?user=samikshak09&background=FFF5F8&ring=C45D8A&fire=E88AB5&currStreakLabel=C45D8A&sideLabels=9E6B84&currStreakNum=68465A&sideNums=68465A&dates=B58A9E&border=F1C5D8)
 
 ---
 
@@ -168,6 +134,8 @@ Life isn't just about coding!
 
 ---
 
-*Building with curiosity, learning with purpose and creating with passion. ♡*
+<p align="center">
+  <i>Building with curiosity, learning with purpose and creating with passion. ♡</i>
+</p>
 
 ![Pink Footer](https://capsule-render.vercel.app/api?type=waving&color=0:F4B6CF,100:3B1832&height=110&section=footer)
