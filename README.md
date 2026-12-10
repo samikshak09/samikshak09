@@ -4,11 +4,9 @@
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=E88AB5&center=true&vCenter=true&width=600&lines=Computer+Engineering+Student;Exploring+AI+%26+Machine+Learning;Python+%7C+Data+Science+%7C+SQL;Turning+Ideas+Into+Reality)](https://git.io/typing-svg)
 
-<p align="center">
-  <a href="https://github.com/samikshak09">GitHub</a> ·
-  <a href="https://www.linkedin.com/in/samiksha-khandagale/">LinkedIn</a> ·
-  <a href="mailto:samikshak0910@gmail.com">Email</a>
-</p>
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/samikshak09)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/samiksha-khandagale/)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:samikshak0910@gmail.com)
 
 ---
 
@@ -34,7 +32,7 @@ I'm passionate about exploring the world of technology, especially Artificial In
 ![C](https://img.shields.io/badge/C-C58AA8?style=flat-square&logo=c&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E98AAE?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-C77BA5?style=flat-square&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-E8B6C9?style=flat-square&logo=javascript&logoColor=593447)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 
 **AI / ML & Data Science**
 
@@ -80,8 +78,10 @@ An AI-powered platform that helps students evaluate their chances of getting int
 
 **Tech Stack:** Python · React · TypeScript · FastAPI · XGBoost · Scikit-learn · SHAP · MongoDB · Gemini
 
-💻 [Explore the GitHub Repository](https://github.com/Shubhk-2005/Major_project)  
+💻 [View GitHub Repository](https://github.com/Shubhk-2005/Major_project)  
 🌐 [Visit Live Demo](https://msadmit.vercel.app)
+
+---
 
 ### 💼 Intern-Ally — AI-Driven Internship & Placement Platform
 
@@ -91,6 +91,8 @@ An intelligent platform designed to simplify campus internship and placement pro
 - Developed as a collaborative project for Smart India Hackathon 2025.
 
 **Tech Stack:** Python · React · Node.js · Express · PostgreSQL
+
+---
 
 ### 📊 Customer Segmentation — K-Means Clustering
 
@@ -102,6 +104,8 @@ A machine learning project focused on identifying customer groups based on incom
 
 **Tech Stack:** Python · Pandas · Scikit-learn · Matplotlib · Seaborn
 
+---
+
 ### 🌍 [JeevanRakshak — Emergency Response System](https://github.com/rionafernandes/JeevanRakshak)
 
 A collaborative project focused on improving emergency response coordination and healthcare accessibility.
@@ -111,6 +115,8 @@ A collaborative project focused on improving emergency response coordination and
 - Hospital resource and capacity management.
 
 **Tech Stack:** React · Flutter · Next.js · Node.js · Python · PostgreSQL · PostGIS
+
+🔗 [View GitHub Repository](https://github.com/rionafernandes/JeevanRakshak)
 
 ---
 
@@ -162,8 +168,6 @@ Life isn't just about coding!
 
 ---
 
-<p align="center">
-  <i>Building with curiosity, learning with purpose and creating with passion. ♡</i>
-</p>
+*Building with curiosity, learning with purpose and creating with passion. ♡*
 
 ![Pink Footer](https://capsule-render.vercel.app/api?type=waving&color=0:F4B6CF,100:3B1832&height=110&section=footer)
